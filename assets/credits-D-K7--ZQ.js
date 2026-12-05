@@ -1,0 +1,1 @@
+var e={author:`LELENCO`,studio:null,year:2026,titleStyle:`amber`},t=()=>e.studio??e.author,n=()=>`by ${t()}`;export{n,t as r,e as t};
