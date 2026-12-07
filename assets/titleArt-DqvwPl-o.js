@@ -1,0 +1,1 @@
+export{n as titleSvg}from"./titleArt-DcBmdh3i.js";
